@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.astreus/api",
+  "title": "Astreus Financial Data",
+  "description": "Sourced financial data: company statements, filings, earnings calls, ownership, assets and macro",
+  "version": "1.5.4",
+  "websiteUrl": "https://astreus.ai",
+  "icons": [
+    {
+      "src": "https://astreus.ai/astreus-icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://astreus.ai/astreus-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://astreus.ai/api/mcp"
+    }
+  ]
+}
