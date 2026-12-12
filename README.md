@@ -54,7 +54,7 @@ store counts) are answered from the assets and their statistics, not guessed fro
 | Ownership and people | Large shareholders, insider transactions, officers and directors, other board seats |
 | Markets | Commodities, currencies, bonds, indices, earnings and economic calendars |
 | Macro and places | Series for countries, regions and cities (rates, inflation, labour, property, tourism …), central banks, governments |
-| World events | Conflicts, international organisations, themes |
+| World events | Conflicts, international organisations |
 
 Coverage runs across the US, the Gulf, Japan, Taiwan, Korea and Europe. `get_coverage` answers what is held for any
 market or data type.
@@ -76,7 +76,7 @@ market or data type.
 ### Claude Code
 
 With an API key from [astreus.ai/developers](https://astreus.ai/developers). Claude Code loads tools on demand, so the
-full list of 64 typed tools costs nothing up front:
+full list of 62 typed tools costs nothing up front:
 
 ```bash
 claude mcp add --transport http astreus https://astreus.ai/api/mcp/full \
@@ -139,7 +139,7 @@ claude mcp add --transport http astreus https://astreus.ai/api/mcp/full \
 | URL | Tools | Best for |
 | --- | --- | --- |
 | `https://astreus.ai/api/mcp` | 19, one per kind of thing; a `section` picks the dataset | Any client. Small enough to load whole. |
-| `https://astreus.ai/api/mcp/full` | 64, one typed tool per dataset (`get_financials`, `get_ownership` …) | Clients that load tools on demand, and integrations that pin schemas |
+| `https://astreus.ai/api/mcp/full` | 62, one typed tool per dataset (`get_financials`, `get_ownership` …) | Clients that load tools on demand, and integrations that pin schemas |
 
 Both reach the same data with the same parameter names.
 
@@ -165,7 +165,7 @@ All read-only, except `send_request`, which files a request with the Astreus tea
 | `get_person` | Find a person, or read one record |
 | `get_institution` | A country's central bank and government |
 | `list_entities` | Lists and screens |
-| `get_entity` | One theme, asset, conflict, organisation or bond |
+| `get_entity` | One asset, conflict, organisation or bond |
 | `send_request` | Tell the Astreus team about an error, wrong or missing data, or a feature you need |
 | `list_requests` | Your requests, with their status and the team's response |
 
